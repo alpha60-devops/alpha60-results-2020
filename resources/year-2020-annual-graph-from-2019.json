@@ -1,0 +1,350 @@
+{
+  "schema": "alpha60.annual-graph-continuation/1",
+  "year": 2020,
+  "source_year": 2019,
+  "source_revision": "f7f8ae5512ad777cae71f254299f4685117ed3af",
+  "input_sha256": "d8fe5bb5f3c8752d72571909bb9a8f193eb3e26f4ec0d352c2f171ef5bdb61fa",
+  "week_fields": [
+    "week_of_year",
+    "sample_week",
+    "downloaders"
+  ],
+  "series": {
+    "expanse-04": {
+      "title": "The Expanse",
+      "audit": "docs/itemized/expanse-04-sample-cache-audit.md",
+      "weekly_product": "data/json/expanse-04-week.json",
+      "weekly_blob": "c75061b853267da3ed6a715705af9c04c8b2a4a8",
+      "weeks": [
+        [
+          1,
+          4,
+          8362489
+        ],
+        [
+          2,
+          5,
+          9736789
+        ],
+        [
+          3,
+          6,
+          10859818
+        ],
+        [
+          4,
+          7,
+          11812566
+        ],
+        [
+          5,
+          8,
+          12457824
+        ],
+        [
+          6,
+          9,
+          13042976
+        ],
+        [
+          7,
+          10,
+          13855319
+        ]
+      ]
+    },
+    "ferhat-ile-sirin": {
+      "title": "Ferhat Ile Sirin",
+      "audit": "docs/itemized/ferhat-ile-sirin-sample-cache-audit.md",
+      "weekly_product": "data/json/ferhat-ile-sirin-week.json",
+      "weekly_blob": "25234e9bdfe23330db0872de9556ee97bcaeffd7",
+      "weeks": [
+        [
+          1,
+          7,
+          24456
+        ],
+        [
+          2,
+          8,
+          30408
+        ],
+        [
+          3,
+          9,
+          32970
+        ],
+        [
+          4,
+          10,
+          36766
+        ],
+        [
+          5,
+          11,
+          41592
+        ]
+      ]
+    },
+    "kurulus-osman-01": {
+      "title": "Kurulus Osman",
+      "audit": "docs/itemized/kurulus-osman-01-sample-cache-audit.md",
+      "weekly_product": "data/json/kurulus-osman-01-week.json",
+      "weekly_blob": "d463fe23bb75a9b466432db39ddc2a4447524323",
+      "weeks": [
+        [
+          1,
+          7,
+          21664
+        ],
+        [
+          2,
+          8,
+          25477
+        ],
+        [
+          3,
+          9,
+          28526
+        ],
+        [
+          4,
+          10,
+          30216
+        ],
+        [
+          5,
+          11,
+          33229
+        ]
+      ]
+    },
+    "mandalorian-108": {
+      "title": "The Mandalorian (mandalorian-108)",
+      "audit": "docs/itemized/mandalorian-108-sample-cache-audit.md",
+      "weekly_product": "data/json/mandalorian-108-week.json",
+      "weekly_blob": "e4d2dd6e927f3b6370ec8702ffbf2ac2c40b88a8",
+      "weeks": [
+        [
+          1,
+          2,
+          7359850
+        ],
+        [
+          2,
+          3,
+          9850047
+        ],
+        [
+          3,
+          4,
+          11876350
+        ],
+        [
+          4,
+          5,
+          13413504
+        ],
+        [
+          5,
+          6,
+          14434113
+        ],
+        [
+          6,
+          7,
+          15404329
+        ],
+        [
+          7,
+          8,
+          16438545
+        ],
+        [
+          8,
+          9,
+          17420995
+        ],
+        [
+          9,
+          10,
+          18322046
+        ],
+        [
+          10,
+          11,
+          19165271
+        ],
+        [
+          11,
+          12,
+          19848251
+        ],
+        [
+          12,
+          13,
+          20593366
+        ],
+        [
+          13,
+          14,
+          21222280
+        ],
+        [
+          14,
+          15,
+          21953790
+        ],
+        [
+          15,
+          16,
+          22593581
+        ],
+        [
+          16,
+          17,
+          23208304
+        ],
+        [
+          17,
+          18,
+          23721958
+        ],
+        [
+          18,
+          19,
+          24260562
+        ],
+        [
+          19,
+          20,
+          24693984
+        ],
+        [
+          20,
+          21,
+          25135808
+        ],
+        [
+          21,
+          22,
+          25502610
+        ],
+        [
+          22,
+          23,
+          25822375
+        ],
+        [
+          23,
+          24,
+          26135093
+        ],
+        [
+          24,
+          25,
+          26447904
+        ],
+        [
+          25,
+          26,
+          26751688
+        ]
+      ]
+    },
+    "marvelous-mrs-maisel-03": {
+      "title": "Marvelous Mrs. Maisel",
+      "audit": "docs/itemized/marvelous-mrs-maisel-03-sample-cache-audit.md",
+      "weekly_product": "data/json/marvelous-mrs-maisel-03-week.json",
+      "weekly_blob": "fec1075d7c8555eb55763c3138a156239cc9bada",
+      "weeks": [
+        [
+          1,
+          5,
+          1879468
+        ],
+        [
+          2,
+          6,
+          2117427
+        ],
+        [
+          3,
+          7,
+          2262417
+        ],
+        [
+          4,
+          8,
+          2428870
+        ],
+        [
+          5,
+          9,
+          2575972
+        ],
+        [
+          6,
+          10,
+          2716549
+        ]
+      ]
+    },
+    "walking-dead-1008": {
+      "title": "The Walking Dead (walking-dead-1008)",
+      "audit": "docs/itemized/walking-dead-1008-sample-cache-audit.md",
+      "weekly_product": "data/json/walking-dead-1008-week.json",
+      "weekly_blob": "91f45be7c57e44148743bd8d44693bb09e346bbb",
+      "weeks": [
+        [
+          1,
+          7,
+          2438021
+        ]
+      ]
+    },
+    "watchmen-109": {
+      "title": "Watchmen (watchmen-109)",
+      "audit": "docs/itemized/watchmen-109-sample-cache-audit.md",
+      "weekly_product": "data/json/watchmen-109-week.json",
+      "weekly_blob": "602e7932490f6248d114c7b92eb4f3050cf188a0",
+      "weeks": [
+        [
+          1,
+          4,
+          2160068
+        ],
+        [
+          2,
+          5,
+          2351631
+        ],
+        [
+          3,
+          6,
+          2503730
+        ],
+        [
+          4,
+          7,
+          2650234
+        ],
+        [
+          5,
+          8,
+          2782824
+        ],
+        [
+          6,
+          9,
+          2926729
+        ],
+        [
+          7,
+          10,
+          3101248
+        ]
+      ]
+    }
+  }
+}
